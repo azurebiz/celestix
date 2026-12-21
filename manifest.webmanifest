@@ -1,0 +1,23 @@
+{
+  "name": "Celestix Cookies",
+  "short_name": "Celestix",
+  "description": "Pesan cookies kacang dalam toples dari Celestix Cookies.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF8EC",
+  "theme_color": "#FFF8EC",
+  "icons": [
+    {
+      "src": "gambar/ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "gambar/ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
